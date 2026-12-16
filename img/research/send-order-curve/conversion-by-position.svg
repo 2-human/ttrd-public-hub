@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="414" rx="8" fill="#ffffff"/>
+<text x="50" y="18" fill="#6b6a66" font-size="14" font-weight="600">Deposits within 7 days, by position in the send order (first 40,000)</text>
+<line x1="50" y1="34" x2="72" y2="34" stroke="#eb6834" stroke-width="2.5" stroke-dasharray=""/>
+<text x="77" y="38" fill="#6b6a66">BOGOF · 10/24 06:00</text>
+<line x1="215" y1="34" x2="237" y2="34" stroke="#2a78d6" stroke-width="2.5" stroke-dasharray=""/>
+<text x="242" y="38" fill="#6b6a66">20% Oct · 10/10 09:00</text>
+<line x1="394" y1="34" x2="416" y2="34" stroke="#1baf7a" stroke-width="2.5" stroke-dasharray=""/>
+<text x="421" y="38" fill="#6b6a66">Trading hours · 10/21 08:00</text>
+<line x1="50" y1="52" x2="72" y2="52" stroke="#c98500" stroke-width="2.5" stroke-dasharray=""/>
+<text x="77" y="56" fill="#6b6a66">20% Nov · 11/07 09:00</text>
+<line x1="228" y1="52" x2="250" y2="52" stroke="#d63a6e" stroke-width="2.5" stroke-dasharray=""/>
+<text x="255" y="56" fill="#6b6a66">BF teaser · 11/22 17:00</text>
+<line x1="420" y1="52" x2="442" y2="52" stroke="#6b8e23" stroke-width="2.5" stroke-dasharray=""/>
+<text x="447" y="56" fill="#6b6a66">Thanksgiving · 11/24 16:00</text>
+<line x1="50" y1="70" x2="72" y2="70" stroke="#8a5a2b" stroke-width="2.5" stroke-dasharray=""/>
+<text x="77" y="74" fill="#6b6a66">Webinars Dec · 11/30 17:00</text>
+<line x1="261" y1="70" x2="283" y2="70" stroke="#2a9fd6" stroke-width="2.5" stroke-dasharray="6 3"/>
+<text x="288" y="74" fill="#6b6a66">Nigeria · Lagos 3rd · 10/28 07:00</text>
+<line x1="50" y1="88" x2="72" y2="88" stroke="#6250d6" stroke-width="2.5" stroke-dasharray="2 2"/>
+<text x="77" y="92" fill="#6b6a66">Managers&#39; webinar 3rd · 10/27 12:40</text>
+<line x1="50" y1="370.0" x2="744" y2="370.0" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="374.0" fill="#8a8984" text-anchor="end">0%</text>
+<line x1="50" y1="355.9" x2="744" y2="355.9" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="359.9" fill="#8a8984" text-anchor="end">2%</text>
+<line x1="50" y1="341.9" x2="744" y2="341.9" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="345.9" fill="#8a8984" text-anchor="end">4%</text>
+<line x1="50" y1="327.8" x2="744" y2="327.8" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="331.8" fill="#8a8984" text-anchor="end">6%</text>
+<line x1="50" y1="313.8" x2="744" y2="313.8" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="317.8" fill="#8a8984" text-anchor="end">8%</text>
+<line x1="50" y1="299.7" x2="744" y2="299.7" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="303.7" fill="#8a8984" text-anchor="end">10%</text>
+<line x1="50" y1="285.7" x2="744" y2="285.7" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="289.7" fill="#8a8984" text-anchor="end">12%</text>
+<line x1="50" y1="271.6" x2="744" y2="271.6" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="275.6" fill="#8a8984" text-anchor="end">14%</text>
+<line x1="50" y1="257.6" x2="744" y2="257.6" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="261.6" fill="#8a8984" text-anchor="end">16%</text>
+<line x1="50" y1="243.5" x2="744" y2="243.5" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="247.5" fill="#8a8984" text-anchor="end">18%</text>
+<line x1="50" y1="229.5" x2="744" y2="229.5" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="233.5" fill="#8a8984" text-anchor="end">20%</text>
+<line x1="50" y1="215.4" x2="744" y2="215.4" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="219.4" fill="#8a8984" text-anchor="end">22%</text>
+<line x1="50" y1="201.4" x2="744" y2="201.4" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="205.4" fill="#8a8984" text-anchor="end">24%</text>
+<line x1="50" y1="187.3" x2="744" y2="187.3" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="191.3" fill="#8a8984" text-anchor="end">26%</text>
+<line x1="50" y1="173.2" x2="744" y2="173.2" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="177.2" fill="#8a8984" text-anchor="end">28%</text>
+<line x1="50" y1="159.2" x2="744" y2="159.2" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="163.2" fill="#8a8984" text-anchor="end">30%</text>
+<line x1="50" y1="145.1" x2="744" y2="145.1" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="149.1" fill="#8a8984" text-anchor="end">32%</text>
+<line x1="50" y1="131.1" x2="744" y2="131.1" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="135.1" fill="#8a8984" text-anchor="end">34%</text>
+<line x1="50" y1="117.0" x2="744" y2="117.0" stroke="#d9d8d2" stroke-width="0.7"/>
+<text x="44" y="121.0" fill="#8a8984" text-anchor="end">36%</text>
+<text x="50.0" y="388" fill="#8a8984" text-anchor="middle">0</text>
+<text x="136.8" y="388" fill="#8a8984" text-anchor="middle">5</text>
+<text x="223.5" y="388" fill="#8a8984" text-anchor="middle">10</text>
+<text x="310.2" y="388" fill="#8a8984" text-anchor="middle">15</text>
+<text x="397.0" y="388" fill="#8a8984" text-anchor="middle">20</text>
+<text x="483.8" y="388" fill="#8a8984" text-anchor="middle">25</text>
+<text x="570.5" y="388" fill="#8a8984" text-anchor="middle">30</text>
+<text x="657.2" y="388" fill="#8a8984" text-anchor="middle">35</text>
+<text x="744.0" y="388" fill="#8a8984" text-anchor="middle">40</text>
+<text x="50" y="408" fill="#8a8984">position in send order, thousands</text>
+<polyline points="58.7,318.0 76.0,337.0 93.4,336.3 110.7,312.4 128.1,237.9 145.4,145.1 162.8,308.9 180.1,353.1 197.5,358.8 214.8,358.8 232.2,357.4 249.5,363.0 266.9,362.3 284.2,366.5 301.6,367.9 318.9,367.2 336.3,366.5 353.6,365.8 371.0,367.2 388.3,367.9 405.7,368.6 423.0,366.5 440.4,368.6 457.7,368.6 475.1,368.6 492.4,368.6 509.8,365.8 527.1,368.6 544.5,370.0 561.8,369.3 579.2,368.6 596.5,370.0 613.9,370.0 631.2,370.0 648.6,370.0 665.9,370.0 683.3,367.9 700.6,368.6 718.0,368.6 735.3,369.3" fill="none" stroke="#eb6834" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,299.0 76.0,274.4 93.4,205.6 110.7,308.2 128.1,347.5 145.4,351.7 162.8,358.8 180.1,359.5 197.5,346.8 214.8,360.2 232.2,365.8 249.5,369.3 266.9,366.5 284.2,366.5 301.6,368.6 318.9,366.5 336.3,368.6 353.6,370.0 371.0,366.5 388.3,367.9 405.7,366.5 423.0,367.2 440.4,367.2 457.7,368.6 475.1,367.2 492.4,368.6 509.8,368.6 527.1,367.9 544.5,369.3 561.8,369.3 613.9,369.7 700.6,369.3" fill="none" stroke="#2a78d6" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,325.0 76.0,337.0 93.4,339.1 110.7,299.0 128.1,123.4 145.4,241.4 162.8,357.4 180.1,363.0 197.5,362.3 214.8,360.9 232.2,363.7 249.5,365.8 266.9,367.2 284.2,367.9 301.6,366.5 318.9,367.9 336.3,366.5 353.6,365.1 371.0,370.0 388.3,367.2 405.7,365.1 423.0,369.3 440.4,367.9 457.7,368.6 475.1,369.3 492.4,368.6 509.8,366.5 527.1,369.3 544.5,367.9 561.8,369.3 613.9,369.6 700.6,369.0" fill="none" stroke="#1baf7a" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,286.4 76.0,331.4 93.4,350.3 110.7,337.7 128.1,331.4 145.4,342.6 162.8,303.2 180.1,202.1 197.5,219.6 214.8,355.9 232.2,354.5 249.5,359.5 266.9,355.2 284.2,358.1 301.6,358.8 318.9,358.8 336.3,365.1 353.6,363.0 371.0,367.2 388.3,365.8 405.7,366.5 423.0,369.3 440.4,369.3 457.7,367.9 475.1,367.2 492.4,367.9 509.8,368.6 527.1,368.6 544.5,369.3 561.8,365.1 613.9,368.2 700.6,370.0" fill="none" stroke="#c98500" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,355.9 76.0,352.4 93.4,360.9 110.7,365.1 128.1,360.9 145.4,360.2 162.8,364.4 180.1,359.5 197.5,362.3 214.8,360.2 232.2,356.6 249.5,360.2 266.9,362.3 284.2,364.4 301.6,361.6 318.9,365.1 336.3,365.8 353.6,364.4 371.0,364.4 388.3,367.9 405.7,365.1 423.0,367.2 440.4,366.5 457.7,369.3 475.1,369.3 492.4,365.8 509.8,368.6 527.1,368.6 544.5,369.3 561.8,367.9 613.9,367.6 700.6,369.2" fill="none" stroke="#d63a6e" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,351.7 76.0,354.9 93.4,356.3 110.7,363.3 128.1,360.2 145.4,360.2 162.8,359.8 180.1,359.5 197.5,359.8 214.8,363.3 232.2,358.1 249.5,355.2 266.9,360.2 284.2,360.2 301.6,365.8 318.9,362.3 336.3,363.7 353.6,365.8 371.0,363.3 388.3,364.0 405.7,367.9 423.0,365.8 440.4,367.9 457.7,367.2 475.1,370.0 492.4,369.3 509.8,365.1 527.1,369.3 544.5,367.2 561.8,368.6 613.9,368.2 700.6,369.0" fill="none" stroke="#6b8e23" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,346.1 76.0,365.8 93.4,356.6 110.7,344.4 128.1,352.4 145.4,354.9 162.8,357.0 180.1,362.6 197.5,355.9 214.8,362.6 232.2,353.8 249.5,356.6 266.9,356.3 284.2,358.8 301.6,364.4 318.9,359.5 336.3,365.1 353.6,359.1 371.0,366.1 388.3,364.4 405.7,367.2 423.0,365.1 440.4,365.4 457.7,368.2 475.1,369.3 492.4,367.9 509.8,368.9 527.1,366.1 544.5,366.5 561.8,369.3 613.9,368.0 700.6,368.9" fill="none" stroke="#8a5a2b" stroke-width="2" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,351.7 76.0,358.8 93.4,359.5 110.7,365.8 128.1,367.2 145.4,366.5 162.8,367.9 180.1,365.1 197.5,365.8 214.8,368.6 232.2,367.9 249.5,368.6 266.9,368.6 284.2,365.8 301.6,370.0 318.9,368.6 336.3,370.0 353.6,370.0 371.0,370.0 388.3,369.3 405.7,369.3 423.0,367.9 440.4,369.3 457.7,369.3 475.1,368.6 492.4,368.6 509.8,367.2 527.1,366.5 544.5,368.6 561.8,369.3 613.9,369.3 700.6,369.3" fill="none" stroke="#2a9fd6" stroke-width="2" stroke-dasharray="6 3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="58.7,329.2 76.0,344.0 93.4,352.4 110.7,341.2 128.1,352.4 145.4,352.4 162.8,360.2 180.1,355.9 197.5,362.3 214.8,363.7 232.2,367.2 249.5,365.1 266.9,367.2 284.2,365.1 301.6,369.3 318.9,367.2 336.3,368.6 353.6,367.2 371.0,368.6 388.3,365.8 405.7,370.0 423.0,369.3 440.4,367.9 457.7,370.0 475.1,370.0 492.4,370.0 509.8,370.0 527.1,367.9 544.5,369.3 561.8,367.9 613.9,368.7 700.6,367.8" fill="none" stroke="#6250d6" stroke-width="2" stroke-dasharray="2 2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="744" y="408" fill="#8a8984" text-anchor="end" font-size="11">one point per 1,000 recipients; PanUI "converted"</text>
+</svg>
